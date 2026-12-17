@@ -21,7 +21,7 @@ Margin-based face embedding models (ArcFace, AdaFace and successors) remain the 
 | Year | Item | Key point | Tag |
 |---|---|---|---|
 | 2026 | NIST FRTE 1:1 results, updated 2026-03-30, [NIST](https://pages.nist.gov/frvt/html/frvt11.html) | Current vendor rankings incl. demographic differentials | [V] |
-| 2025 | Kim, Jain, Liu, face recognition survey, [arXiv 2505.24247](https://arxiv.org/abs/2505.24247) | Top FRTE 1:N FNIR 0.15% at FPIR 0.001, gallery 10M+ | [V] |
+| 2025 | Kim, Jain, Liu, "50 Years of Automated Face Recognition", [arXiv 2505.24247](https://arxiv.org/abs/2505.24247) | Top FRTE 1:N FNIR 0.15% at FPIR 0.001, gallery 10M+ | [V] |
 | 2025 | Klare, NIST IFPC 2025 presentation, [PDF](https://pages.nist.gov/ifpc/2025/presentations/37.pdf) | Error trend over three years | [V] |
 | 2025 | Deep learning models for robust facial liveness detection, [arXiv 2508.09094](https://arxiv.org/abs/2508.09094) | Targets deepfake and AI spoofing; multi-dataset training | [V] |
 | 2025 | Face anti-spoofing survey, [Applied Sciences 15(12) 6891](https://www.mdpi.com/2076-3417/15/12/6891) | Review of deep FAS | [V] |
